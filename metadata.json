@@ -1,0 +1,8 @@
+{
+  "name": "BrickMosaic Studio",
+  "description": "Interactive 32x32 and 48x48 LEGO logo mosaic builder with 8-step guided blueprint, combo scoring, BrickLink CSV export, and dual White Studio / Black Showcase themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
